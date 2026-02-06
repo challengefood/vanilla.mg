@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge Food Madagascar | Vanille Bourbon & Épices de la SAVA</title>
+    <meta name="description" content="Producteur et exportateur de vanille de Madagascar. Vanille bourbon, gousse de vanille gourmet, poivre sauvage et cacao de Sambava.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="video-bg">
+        <video autoplay muted loop playsinline poster="Sambava3.jpg">
+            <source src="Vidéo_de_paysage_drone_SAVA.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <main class="viewport">
+        <div class="world">
+
+            <section class="page page-1" id="accueil">
+                <div class="content">
+                    <h1 class="seo-title">Vanille de Madagascar <span class="subtitle">Vanilla planifolia Madagascar</span></h1>
+                    <p class="description">
+                        Au cœur de la <strong>région SAVA</strong>, notre <strong>vanille de Sambava</strong> est le fruit d'un terroir d'exception. 
+                        <strong>Producteur vanille Madagascar</strong>, nous garantissons une <strong>vanille naturelle</strong> affinée selon les méthodes traditionnelles de la <strong>côte nord-est Madagascar</strong>.
+                    </p>
+                </div>
+            </section>
+
+            <section class="page page-2" id="boutique">
+                <div class="content">
+                    <h2 class="seo-heading">Acheter vanille de Madagascar</h2>
+                    <div class="product-rotator">
+                        <div class="product-item">
+                            <img src="01 vanille gousses (1).jpg" alt="gousse de vanille de Madagascar grade gourmet">
+                            <h3>Vanille Premium Madagascar</h3>
+                            <p>Notes crémeuses, arôme vanillé intense, vanille aux graines noires.</p>
+                        </div>
+                        <div class="product-item">
+                            <img src="OIP.webp" alt="poivre sauvage Madagascar">
+                            <h3>Poivre Sauvage Voatsiperifery</h3>
+                            <p>Épices exotiques premium récoltées à la main.</p>
+                        </div>
+                        <div class="product-item">
+                            <img src="R.jpeg" alt="cacao de Madagascar en gros">
+                            <h3>Cacao de Madagascar</h3>
+                            <p>Fèves brutes pour chocolaterie et pâtisserie professionnelle.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page page-3" id="engagement">
+                <div class="content">
+                    <h2 class="seo-heading">Vanille Durable & Équitable</h2>
+                    <div class="impact-grid">
+                        <div class="impact-card">
+                            <img src="12.jpg" alt="Vanille Fairtrade Madagascar ErEDD">
+                            <h4>Engagement ErEDD</h4>
+                            <p>Éducation durable pour la jeunesse de Sambava.</p>
+                        </div>
+                        <div class="impact-card">
+                            <img src="Id_89 Sol nu interdit – érosion et perte sol  (1).jpg" alt="vanille traçable Madagascar reboisement">
+                            <h4>Reboisement</h4>
+                            <p>Protection du terroir de vanille Madagascar.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page page-4" id="news">
+                <div class="content">
+                    <h2 class="seo-heading">Des nouvelles de la vanille</h2>
+                    <ul class="news-links">
+                        <li><a href="https://midi-madagasikara.mg/" target="_blank">Campagne 2025-2026 : Ouverture des marchés à Sambava</a></li>
+                        <li><a href="https://lexpress.mg/" target="_blank">Certifications Bio & Ecocert : L'exportation de vanille bourbon</a></li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <div class="footer-action">
+        <a href="mailto:contact@challenge-food.mg" class="btn-order">Commander</a>
+    </div>
+
+    <script>
+        const world = document.querySelector('.world');
+        window.addEventListener('scroll', () => {
+            const scrollPercent = window.scrollY / (document.body.offsetHeight - window.innerHeight);
+            const rotation = scrollPercent * 270; // Rotation de 270 degrés au total
+            world.style.transform = `translateZ(-100vw) rotateX(${rotation}deg)`;
+        });
+    </script>
+</body>
+</html>

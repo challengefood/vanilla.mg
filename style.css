@@ -1,0 +1,112 @@
+:root {
+    --aesop-bg: #fffefc;
+    --aesop-text: #333;
+    --aesop-accent: #c0a080; /* Teinte vanille */
+    --transition-slow: cubic-bezier(0.15, 0, 0.15, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    height: 500vh; /* Longueur pour le scroll */
+    background-color: var(--aesop-bg);
+    color: var(--aesop-text);
+    font-family: "Optima", "Palatino", serif;
+    overflow-x: hidden;
+}
+
+/* VIDEO BACKGROUND */
+.video-bg {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+.video-bg video {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    filter: brightness(0.6) grayscale(20%);
+}
+
+/* 3D ENGINE */
+.viewport {
+    position: fixed;
+    top: 0; width: 100vw; height: 100vh;
+    perspective: 2000px;
+}
+
+.world {
+    position: absolute;
+    width: 100%; height: 100%;
+    transform-style: preserve-3d;
+    transform: translateZ(-100vw) rotateX(0deg);
+    transition: transform 0.1s linear;
+}
+
+/* PAGES SETUP */
+.page {
+    position: absolute;
+    width: 100vw; height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10%;
+    backface-visibility: hidden;
+}
+
+.page-1 { transform: rotateX(0deg) translateZ(100vw); }
+.page-2 { transform: rotateX(-90deg) translateZ(100vw); }
+.page-3 { transform: rotateX(-180deg) translateZ(100vw); }
+.page-4 { transform: rotateX(-270deg) translateZ(100vw); }
+
+/* CONTENT STYLING (AESOP STYLE) */
+.content {
+    max-width: 800px;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 60px;
+    border-radius: 2px;
+    text-align: center;
+}
+
+.seo-title { font-size: 3rem; font-weight: 300; letter-spacing: 4px; text-transform: uppercase; }
+.subtitle { display: block; font-size: 1rem; color: var(--aesop-accent); margin-top: 10px; }
+.description { margin-top: 30px; font-size: 1.2rem; line-height: 1.8; font-weight: 300; }
+
+/* BOUTIQUE ROTATIVE DANS LA PAGE */
+.product-rotator {
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
+    padding: 20px 0;
+}
+.product-item img {
+    height: 300px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* FOOTER ACTION */
+.footer-action {
+    position: fixed;
+    bottom: 50px; left: 0; width: 100%;
+    text-align: center;
+    z-index: 100;
+}
+.btn-order {
+    text-decoration: none;
+    color: white;
+    background: var(--aesop-text);
+    padding: 15px 50px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+.btn-order:hover {
+    background: var(--aesop-accent);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .content { padding: 30px; width: 90%; }
+    .seo-title { font-size: 1.8rem; }
+}
